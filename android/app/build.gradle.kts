@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.example.auth_with_supabase"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -20,13 +20,10 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.example.auth_with_supabase"
-        // You can update the following values to match your application needs.
-        // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
-        versionCode = flutter.versionCode
+        minSdk = flutter.minSdkVersion.toInt() // Добавьте .toInt()
+        targetSdk = flutter.targetSdkVersion.toInt() // Добавьте .toInt()
+        versionCode = flutter.versionCode.toInt() // Добавьте .toInt()
         versionName = flutter.versionName
     }
 
